@@ -55,3 +55,26 @@ test('customer testimonials remain visible without unsupported service or self-s
   assert.equal(businessNodes(html).length,1,`${route}: company identity is retained`);
  }
 });
+test('the qualifying-repair opener mount is an installed service, including after build normalization',()=>{
+ const {normalizeHtmlSchema}=require('../lib/blog-business-schema');
+ const html=fs.readFileSync(path.join(__dirname,'../public/valiant-signature-opener-mount/index.html'),'utf8');
+ for(const source of [html,normalizeHtmlSchema(html)]){
+  const nodes=[];
+  const walk=value=>{
+   if(Array.isArray(value))value.forEach(walk);
+   else if(value&&typeof value==='object'){
+    nodes.push(value);Object.values(value).forEach(walk);
+   }
+  };
+  [...source.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].forEach(m=>walk(JSON.parse(m[1])));
+  assert.ok(!nodes.some(n=>[n['@type']].flat().includes('Product')),'not a standalone shopping product');
+  const service=nodes.find(n=>n['@id']==='https://www.valiantdoor.com/valiant-signature-opener-mount#service'&&n['@type']==='Service');
+  assert.ok(service);
+  assert.deepEqual(service.provider,{'@id':profile['@id']});
+  assert.match(service.serviceType,/fabrication and installation/);
+  assert.match(service.offers.description,/qualifying garage door repair/);
+  const page=nodes.find(n=>n['@id']==='https://www.valiantdoor.com/valiant-signature-opener-mount#webpage');
+  assert.deepEqual(page.mainEntity,{'@id':service['@id']});
+  assert.match(source,/free with every qualifying repair for a limited time/);
+ }
+});
