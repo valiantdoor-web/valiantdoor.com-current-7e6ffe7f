@@ -32,7 +32,7 @@
   .cc-detail-crumbs a { color:#e5c66d; }
   .cc-detail-hero { overflow:hidden; border:1px solid rgba(214,180,90,.36); border-radius:20px; background:linear-gradient(145deg,#17191e,#08090b 70%); box-shadow:0 22px 52px rgba(0,0,0,.3); }
   .cc-detail-player { background:#030405; }
-  .cc-detail-player video { display:block; width:100%; max-height:75vh; aspect-ratio:16/9; object-fit:contain; background:#030405; }
+  .cc-detail-player video { display:block; width:100%;height:auto; max-height:75vh; aspect-ratio:16/9; object-fit:contain; background:#030405; }
   .cc-detail-copy { padding:clamp(24px,5vw,48px); }
   .cc-detail-eyebrow { margin:0 0 10px; color:#d9bb66; font-size:.78rem; font-weight:900; letter-spacing:.12em; text-transform:uppercase; }
   .cc-detail-copy h1 { margin:0; color:#fff; font-size:clamp(2rem,5.5vw,4rem); line-height:1.04; text-wrap:balance; }
@@ -287,8 +287,7 @@
   <nav class="cc-detail-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/short-repair-videos">Repair Videos</a><span>/</span><span>San Ramon</span></nav>
   <article class="cc-detail-hero">
     <div class="cc-detail-player">
-      <video controls preload="none" playsinline poster="/assets/companycam-videos/companycam-19174153-poster.webp" aria-label="Garage Door Bottom Bracket Inspection in San Ramon, CA">
-        <source src="/assets/companycam-videos/companycam-19174153.mp4" type="video/mp4">
+      <video controls preload="metadata" width="1080" height="1920" src="/assets/companycam-videos/companycam-19174153.mp4" playsinline poster="/assets/companycam-videos/companycam-19174153-poster.webp" aria-label="Garage Door Bottom Bracket Inspection in San Ramon, CA">
         <a href="/assets/companycam-videos/companycam-19174153.mp4">Watch Garage Door Bottom Bracket Inspection in San Ramon, CA</a>
       </video>
     </div>
