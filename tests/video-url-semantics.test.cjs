@@ -72,7 +72,50 @@ test('invalid JSON and unknown URL protocols are left alone; generated JSON rema
   assert.equal(graphs(transformed)[0].description,safe.description);
 });
 
-test('video XML sitemap is byte-identical to the release baseline', () => {
+test('the video sitemap retains the original entries and media metadata', () => {
   const file='public/sitemap-video.xml';
-  assert.equal(fs.readFileSync(path.join(root,file),'utf8'),execFileSync('git',['show',`${baseline}:${file}`],{cwd:root,encoding:'utf8'}));
+  const entries = xml => [...xml.matchAll(/<url>[^]*?<\/url>/g)].map(entry => entry[0].replace(/\n[ \t]*<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/g, ''));
+  const before = entries(execFileSync('git',['show',`${baseline}:${file}`],{cwd:root,encoding:'utf8'}));
+  const current = entries(fs.readFileSync(path.join(root,file),'utf8'));
+  assert.deepEqual(current.filter(entry => !entry.includes('<loc>https://www.valiantdoor.com/videos/watch/')), before);
+});
+
+test('updated watch pages have one primary player and a consistent self-canonical sitemap entry', () => {
+  const read = file => fs.readFileSync(path.join(root,'public',file),'utf8');
+  const xml = read('sitemap-video.xml');
+  const entries = [...xml.matchAll(/<url>([^]*?)<\/url>/g)].map(m => m[1]);
+  const locs = entries.map(entry => entry.match(/<loc>([^<]+)<\/loc>/)[1]);
+  assert.equal(new Set(locs).size, locs.length);
+  const inserted = entries.filter(entry => entry.includes('/videos/watch/'));
+  assert.equal(inserted.length, 4);
+  const library = read('short-repair-videos/index.html');
+  const siteMap = read('site-map/index.html');
+  for (const entry of entries.filter(e => /<lastmod>2026-12-02<\/lastmod>|<loc>https:\/\/www\.valiantdoor\.com\/videos\/watch\//.test(e))) {
+    const url = entry.match(/<loc>([^<]+)<\/loc>/)[1];
+    const route = new URL(url).pathname;
+    const headAndBody = read(route.slice(1)+'/index.html');
+    assert.ok(headAndBody.includes('<link rel="canonical" href="'+url+'">'),url);
+    assert.ok(!/<meta[^>]+name="robots"[^>]+noindex/i.test(headAndBody),url);
+    const main = headAndBody.match(/<main\b[^>]*>([^]*?)<\/main>/)[1];
+    assert.equal([...main.matchAll(/<h1\b/g)].length,1,url);
+    const players = [...main.matchAll(/<(video|iframe)\b[^>]*>/g)];
+    assert.equal(players.length,1,url);
+    assert.ok(main.indexOf('<h1') < players[0].index,url);
+    const [video] = graphs(headAndBody).flatMap(nodes);
+    const embed = players[0][1] === 'iframe';
+    const asset = new URL(players[0][0].match(/\bsrc="([^"]+)"/)[1],url).href;
+    const xmlTag = embed ? 'player_loc' : 'content_loc';
+    assert.ok(entry.includes('<video:'+xmlTag+'>'+asset+'</video:'+xmlTag+'>'),url);
+    assert.equal(video[embed ? 'embedUrl' : 'contentUrl'],asset,url);
+    if (!embed) {
+      assert.match(players[0][0],/\bcontrols\b.*\bwidth="\d+".*\bheight="\d+"/,url);
+      const poster = new URL(players[0][0].match(/\bposter="([^"]+)"/)[1],url).href;
+      assert.ok([].concat(video.thumbnailUrl).includes(poster),url);
+      assert.ok(entry.includes('<video:thumbnail_loc>'+poster+'</video:thumbnail_loc>'),url);
+    }
+    if (route.startsWith('/videos/watch/')) {
+      assert.ok(library.includes('href="'+route+'"'),url);
+      assert.ok(siteMap.includes('href="'+route+'"'),url);
+    }
+  }
 });
