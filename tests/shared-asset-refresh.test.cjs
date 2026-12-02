@@ -24,7 +24,7 @@ test('every maintained HTML/template uses current shared JS and CSS immutable UR
   }
   // Six custom no-chrome pages intentionally omit the broad shared stylesheet;
   // their launcher-only stylesheet fallback is covered by chat-on-demand tests.
-  assert.deepEqual(counts,{js:585,css:579});
+  assert.deepEqual(counts,{js:589,css:583});
 });
 test('shared CSS is reproducibly compiled and original design source remains byte-preserved',()=>{
   const source=fs.readFileSync(path.join(root,'public/css/global-chrome.css'),'utf8');
