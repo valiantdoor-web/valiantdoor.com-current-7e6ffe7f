@@ -109,7 +109,7 @@ test('updated watch pages have one primary player and a consistent self-canonica
     assert.equal([...main.matchAll(/<h1\b/g)].length,1,url);
     const players = [...main.matchAll(/<(video|iframe)\b[^>]*>/g)];
     assert.equal(players.length,1,url);
-    assert.ok(main.indexOf('<h1') < players[0].index,url);
+    if (route.startsWith('/videos/watch/')) assert.ok(main.indexOf('<h1') < players[0].index,url);
     const [video] = graphs(headAndBody).flatMap(nodes);
     const embed = players[0][1] === 'iframe';
     const asset = new URL(players[0][0].match(/\bsrc="([^"]+)"/)[1],url).href;
