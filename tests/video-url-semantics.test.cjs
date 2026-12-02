@@ -86,6 +86,15 @@ test('updated watch pages have one primary player and a consistent self-canonica
   const entries = [...xml.matchAll(/<url>([^]*?)<\/url>/g)].map(m => m[1]);
   const locs = entries.map(entry => entry.match(/<loc>([^<]+)<\/loc>/)[1]);
   assert.equal(new Set(locs).size, locs.length);
+  const sources = {
+    'garage-door-spring-replacement': 'duramaster-spring-hardware-overview',
+    'moenave-garage-doors': 'moenave-architectural-film',
+    'proof-before-proposal': 'valiant-housecall-pro-experience-2026',
+    'mastertech': 'meet-valiant-master-technician'
+  };
+  for (const [source,slug] of Object.entries(sources)) {
+    assert.ok(read(source+'/index.html').includes('href="/videos/watch/'+slug+'"'),source);
+  }
   const inserted = entries.filter(entry => entry.includes('/videos/watch/'));
   assert.equal(inserted.length, 4);
   const library = read('short-repair-videos/index.html');
