@@ -8,7 +8,27 @@ const {refresh,cities,areaSources,titles,guides}=require('../scripts/refresh-seo
 const root=path.resolve(__dirname,'..');
 const read=route=>fs.readFileSync(path.join(root,'public',route,'index.html'),'utf8');
 const walk=dir=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(dir,e.name)):e.name.endsWith('.html')?[path.join(dir,e.name)]:[]);
-function originalText(html){const $=load(html);$('script,style,[data-valiant-seo-reference],[data-valiant-seo-completion],#featured-watch-sitemap,#featured-watch-pages,a[href^="/videos/watch/"]').remove();return $('body').text().replace(/\s+/g,' ').trim();}
+// The owner approved this exact regional referral on 2026-12-11. Remove only
+// these added bytes when comparing the homepage with its earlier copy.
+const approvedHomeReferral='<section class="valiant-seo-reference container" data-valiant-regional-referral="bullock-garage-doors"><h2>Garage Door Service In The Sacramento Valley</h2><p>Looking for garage door service outside Valiant\'s East Bay area? For Woodland and the surrounding Sacramento Valley, visit <a href="https://bullock-garage-rebuild.vercel.app/">Bullock Garage Doors</a>. Contact Bullock directly to confirm coverage, service options, and availability.</p></section>';
+function originalText(html){const $=load(html.replace(approvedHomeReferral,''));$('script,style,[data-valiant-seo-reference],[data-valiant-seo-completion],#featured-watch-sitemap,#featured-watch-pages,a[href^="/videos/watch/"]').remove();return $('body').text().replace(/\s+/g,' ').trim();}
+test('the four approved regional referrals retain visible branded links and regional context',()=>{
+  assert.ok(read('').includes(approvedHomeReferral),'homepage referral must match the narrowly approved preservation exception');
+  const routes=['','videos/how-to/what-does-a-proper-garage-door-sensor-repair-look-like','videos/how-to/how-do-you-repair-and-hide-garage-door-sensor-wiring','videos/how-to/how-does-a-professional-replace-a-broken-garage-door-spring'];
+  for(const route of routes){
+    const $=load(read(route)),section=$('main section[data-valiant-regional-referral="bullock-garage-doors"]');
+    assert.equal(section.length,1,route||'/');
+    const link=section.find('a[href]');
+    assert.equal(link.length,1,route||'/');
+    assert.equal(link.attr('href'),'https://bullock-garage-rebuild.vercel.app/');
+    assert.equal(link.text(),'Bullock Garage Doors');
+    assert.equal($('a[href="https://bullock-garage-rebuild.vercel.app/"]').length,1);
+    assert.equal(section.find('[hidden],[aria-hidden="true"],script,style').length,0);
+    assert.equal(section.is('[hidden],[aria-hidden="true"]'),false);
+    assert.match(section.text(),/Woodland/);assert.match(section.text(),/Sacramento Valley/);
+    assert.match(section.text(),/confirm coverage/);assert.match(section.text(),/availability/);
+  }
+});
 test('SEO additions preserve earlier copy except the explicit 2026-10-25 editorial rewrites',()=>{
   const routes=new Set([...areaSources,...Object.keys(titles),...guides.keys()]);
   for(const route of routes){
