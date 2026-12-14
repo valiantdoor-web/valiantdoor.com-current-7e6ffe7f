@@ -23,7 +23,8 @@
     "test:seo-completion": "node scripts/refresh-seo-completion.cjs && node --test tests/seo-completion.test.cjs",
     "test:agent-discovery": "node --test tests/webmcp.test.cjs tests/ai-catalog.test.cjs tests/agent-discovery-assets.test.cjs",
     "test:spring-calculator": "node --test tests/spring-calculator.test.cjs",
-    "test:surgical-fixes": "CHAT_TEST_MINIFIED=1 node --test tests/clarity-bootstrap.test.cjs tests/obsolete-searchatlas.test.cjs tests/blog-toc.test.cjs tests/video-url-semantics.test.cjs tests/image-dimensions.test.cjs tests/chat-on-demand.test.cjs tests/shared-asset-refresh.test.cjs"
+    "test:surgical-fixes": "CHAT_TEST_MINIFIED=1 node --test tests/clarity-bootstrap.test.cjs tests/obsolete-searchatlas.test.cjs tests/blog-toc.test.cjs tests/video-url-semantics.test.cjs tests/image-dimensions.test.cjs tests/chat-on-demand.test.cjs tests/shared-asset-refresh.test.cjs",
+    "build:product-pages": "python3 scripts/build-opener-product-pages.py"
   },
   "repository": {
     "type": "git",
