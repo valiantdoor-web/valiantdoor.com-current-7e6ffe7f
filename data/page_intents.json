@@ -414,6 +414,84 @@
       "sitemap_label": "Request urgent garage door repair",
       "include_in_sitemap": true,
       "include_in_llms": true
+    },
+    {
+      "route": "/garage-door-openers/liftmaster-2420l-7",
+      "file": "public/garage-door-openers/liftmaster-2420l-7/index.html",
+      "intent": "product_opener",
+      "title": "LiftMaster 2420L-7 Opener & Installation | Valiant",
+      "description": "LiftMaster 2420L-7 opener hardware and professional installation in Pleasanton and the Tri-Valley.",
+      "canonical": "https://www.valiantdoor.com/garage-door-openers/liftmaster-2420l-7",
+      "h1_html": "LIFTMASTER<span>2420L-7</span>",
+      "sitemap_category": "LiftMaster Product Pages",
+      "sitemap_label": "LiftMaster 2420L-7",
+      "include_in_sitemap": true,
+      "include_in_llms": true
+    },
+    {
+      "route": "/garage-door-openers/liftmaster-6580l-7",
+      "file": "public/garage-door-openers/liftmaster-6580l-7/index.html",
+      "intent": "product_opener",
+      "title": "LiftMaster 6580L-7 Opener & Installation | Valiant",
+      "description": "LiftMaster 6580L-7 opener hardware and professional installation in Pleasanton and the Tri-Valley.",
+      "canonical": "https://www.valiantdoor.com/garage-door-openers/liftmaster-6580l-7",
+      "h1_html": "LIFTMASTER<span>6580L-7</span>",
+      "sitemap_category": "LiftMaster Product Pages",
+      "sitemap_label": "LiftMaster 6580L-7",
+      "include_in_sitemap": true,
+      "include_in_llms": true
+    },
+    {
+      "route": "/garage-door-openers/liftmaster-6690l-7",
+      "file": "public/garage-door-openers/liftmaster-6690l-7/index.html",
+      "intent": "product_opener",
+      "title": "LiftMaster 6690L-7 Opener & Installation | Valiant",
+      "description": "LiftMaster 6690L-7 opener hardware and professional installation in Pleasanton and the Tri-Valley.",
+      "canonical": "https://www.valiantdoor.com/garage-door-openers/liftmaster-6690l-7",
+      "h1_html": "LIFTMASTER<span>6690L-7</span>",
+      "sitemap_category": "LiftMaster Product Pages",
+      "sitemap_label": "LiftMaster 6690L-7",
+      "include_in_sitemap": true,
+      "include_in_llms": true
+    },
+    {
+      "route": "/garage-door-openers/liftmaster-4690l-7",
+      "file": "public/garage-door-openers/liftmaster-4690l-7/index.html",
+      "intent": "product_opener",
+      "title": "LiftMaster 4690L-7 Opener & Installation | Valiant",
+      "description": "LiftMaster 4690L-7 opener hardware and professional installation in Pleasanton and the Tri-Valley.",
+      "canonical": "https://www.valiantdoor.com/garage-door-openers/liftmaster-4690l-7",
+      "h1_html": "LIFTMASTER<span>4690L-7</span>",
+      "sitemap_category": "LiftMaster Product Pages",
+      "sitemap_label": "LiftMaster 4690L-7",
+      "include_in_sitemap": true,
+      "include_in_llms": true
+    },
+    {
+      "route": "/garage-door-openers/liftmaster-98022",
+      "file": "public/garage-door-openers/liftmaster-98022/index.html",
+      "intent": "product_opener",
+      "title": "LiftMaster 98022 Opener & Installation | Valiant",
+      "description": "LiftMaster 98022 opener hardware and professional installation in Pleasanton and the Tri-Valley.",
+      "canonical": "https://www.valiantdoor.com/garage-door-openers/liftmaster-98022",
+      "h1_html": "LIFTMASTER<span>98022</span>",
+      "sitemap_category": "LiftMaster Product Pages",
+      "sitemap_label": "LiftMaster 98022",
+      "include_in_sitemap": true,
+      "include_in_llms": true
+    },
+    {
+      "route": "/garage-door-openers/liftmaster-98032",
+      "file": "public/garage-door-openers/liftmaster-98032/index.html",
+      "intent": "product_opener",
+      "title": "LiftMaster 98032 Opener & Installation | Valiant",
+      "description": "LiftMaster 98032 opener hardware and professional installation in Pleasanton and the Tri-Valley.",
+      "canonical": "https://www.valiantdoor.com/garage-door-openers/liftmaster-98032",
+      "h1_html": "LIFTMASTER<span>98032</span>",
+      "sitemap_category": "LiftMaster Product Pages",
+      "sitemap_label": "LiftMaster 98032",
+      "include_in_sitemap": true,
+      "include_in_llms": true
     }
   ]
 }

@@ -1,0 +1,192 @@
+{
+  "brand": "LiftMaster",
+  "currency": "USD",
+  "products": [
+    {
+      "slug": "liftmaster-2420l-7",
+      "name": "LiftMaster 2420L-7",
+      "manufacturerModel": "2420L",
+      "price": 449,
+      "installationBase": 229,
+      "manufacturerUrl": "https://www.liftmaster.com/3-4-hps-chain-drive-opener-with-built-in-camera-battery-backup-and-myq-connectivity/p/2420L",
+      "headline": "Everyday strength. A smarter garage.",
+      "summary": "A DC chain-drive opener with a built-in camera, battery backup and myQ connectivity. A practical option when you want dependable daily operation and a live view of the garage.",
+      "features": [
+        "DC chain-drive operation",
+        "Integrated wide-angle camera",
+        "Battery backup",
+        "myQ smartphone control",
+        "Soft start and stop"
+      ],
+      "specs": {
+        "Drive": "Chain",
+        "Motor": "DC; 3/4 HPs comparison rating",
+        "Camera": "Built-in wide-angle camera",
+        "Motion-activated lighting": "No",
+        "Battery backup": "Yes",
+        "myQ": "Yes"
+      },
+      "manufacturerWarranty": "5-year motor and 1-year parts warranty. See the manufacturer’s warranty terms for coverage and exclusions.",
+      "imagePath": "/assets/openers/liftmaster-2420l.webp",
+      "mount": "Ceiling mount",
+      "route": "/garage-door-openers/liftmaster-2420l-7",
+      "compatibility": "We check door balance, rail length, mounting space and compatibility with your existing remotes and wall controls before installation."
+    },
+    {
+      "slug": "liftmaster-6580l-7",
+      "name": "LiftMaster 6580L-7",
+      "manufacturerModel": "6580L",
+      "price": 489,
+      "installationBase": 229,
+      "manufacturerUrl": "https://www.liftmaster.com/liftmaster-1-hps-belt-drive-opener-with-battery-backup-and-myq-connectivity/p/6580L",
+      "headline": "A quieter arrival. A clearer view.",
+      "summary": "A belt-drive opener that pairs quiet DC operation with an adjustable camera and bright dual LED lighting. A strong fit for attached garages where sound and everyday convenience matter.",
+      "features": [
+        "DC belt-drive operation",
+        "Integrated 360-degree swivel camera with night vision",
+        "1,500-lumen dual LED lighting",
+        "Motion-activated lighting",
+        "Battery backup and myQ control"
+      ],
+      "specs": {
+        "Drive": "Belt",
+        "Motor": "DC; 1 HPs comparison rating",
+        "Camera": "Integrated 360-degree swivel camera",
+        "Lighting": "Dual LED, 1,500 lumens",
+        "Motion-activated lighting": "Yes",
+        "Battery backup": "Yes",
+        "myQ": "Yes",
+        "Soft start/stop": "Yes"
+      },
+      "manufacturerWarranty": "6-year motor and belt warranty; 1-year parts warranty.",
+      "imagePath": "/assets/openers/2026/liftmaster-6580l-premium.webp",
+      "mount": "Ceiling mount",
+      "route": "/garage-door-openers/liftmaster-6580l-7",
+      "compatibility": "We confirm the appropriate rail length, door balance, ceiling mounting and compatibility with your controls before installation."
+    },
+    {
+      "slug": "liftmaster-6690l-7",
+      "name": "LiftMaster 6690L-7",
+      "manufacturerModel": "6690L",
+      "price": 549,
+      "installationBase": 229,
+      "manufacturerUrl": "https://www.liftmaster.com/liftmaster-1-1-4-hps-belt-drive-opener-with-battery-backup-and-myq-connectivity/p/6690L",
+      "headline": "More light. Quiet power.",
+      "summary": "A premium DC belt-drive opener with a 360-degree swivel camera, 2,000-lumen LED ring and battery backup. Designed for frequent use while keeping operation quiet.",
+      "features": [
+        "DC belt-drive operation",
+        "Integrated 360-degree swivel camera with night vision",
+        "2,000-lumen LED ring",
+        "Battery backup and myQ control",
+        "Lifetime manufacturer motor and belt warranty"
+      ],
+      "specs": {
+        "Drive": "Belt",
+        "Motor": "DC; 1-1/4 HPs comparison rating",
+        "Camera": "Integrated 360-degree swivel camera",
+        "Lighting": "LED ring, 2,000 lumens",
+        "Motion-activated lighting": "Yes",
+        "Battery backup": "Yes",
+        "myQ": "Yes",
+        "Catalog configuration": "7-foot rail package"
+      },
+      "manufacturerWarranty": "Lifetime motor and belt warranty; 5-year parts warranty.",
+      "imagePath": "/assets/openers/2026/liftmaster-6690l-premium.webp",
+      "mount": "Ceiling mount",
+      "route": "/garage-door-openers/liftmaster-6690l-7",
+      "compatibility": "This package includes a 7-foot rail. Taller doors and different rails require scope verification. Door balance must be checked before installation."
+    },
+    {
+      "slug": "liftmaster-4690l-7",
+      "name": "LiftMaster 4690L-7",
+      "manufacturerModel": "4690L",
+      "price": 599,
+      "installationBase": 229,
+      "manufacturerUrl": "https://www.liftmaster.com/heavy-duty-dc-led-battery-backup-chain-drive-wi-fi-with-integrated-camera/p/4690L",
+      "headline": "Chain-drive strength for frequent use.",
+      "summary": "A heavy-duty DC chain-drive opener with an adjustable camera, 2,000-lumen lighting and battery backup. Built for customers who want chain-drive operation with modern monitoring and control.",
+      "features": [
+        "Heavy-duty DC chain drive",
+        "Integrated 360-degree swivel camera with night vision",
+        "2,000-lumen LED ring",
+        "Battery backup",
+        "myQ smartphone control and diagnostics"
+      ],
+      "specs": {
+        "Drive": "Chain",
+        "Motor": "Heavy-duty DC",
+        "Camera": "Integrated 360-degree swivel camera",
+        "Lighting": "LED ring, 2,000 lumens",
+        "Motion detection": "Yes",
+        "Battery backup": "Yes",
+        "myQ": "Yes",
+        "Soft start/stop": "Yes"
+      },
+      "manufacturerWarranty": "Lifetime motor warranty; 5-year parts warranty.",
+      "imagePath": "/assets/openers/2026/liftmaster-4690l-premium.webp",
+      "mount": "Ceiling mount",
+      "route": "/garage-door-openers/liftmaster-4690l-7",
+      "compatibility": "We verify rail length, mounting space, door balance and compatibility with your controls before installation."
+    },
+    {
+      "slug": "liftmaster-98022",
+      "name": "LiftMaster 98022",
+      "manufacturerModel": "98022",
+      "price": 799,
+      "installationBase": 249,
+      "manufacturerUrl": "https://www.liftmaster.com/premium-series-dc-battery-backup-wall-mount-wi-fi-garage-door-opener/p/98022MC",
+      "headline": "Open up your ceiling space.",
+      "summary": "A wall-mount DC opener that moves the motor beside the door and frees the overhead area. Battery backup, myQ connectivity and a remote LED light support everyday convenience.",
+      "features": [
+        "Wall-mount design",
+        "DC operation",
+        "Battery backup",
+        "1,000-lumen remote LED lighting",
+        "myQ connectivity and Timer-to-Close"
+      ],
+      "specs": {
+        "Mount": "Wall mount",
+        "Motor": "DC",
+        "Lighting": "Remote LED, 1,000 lumens",
+        "Battery backup": "Yes",
+        "Timer-to-Close": "Yes",
+        "Published lift capacity": "Compatible doors up to 850 lb"
+      },
+      "manufacturerWarranty": "Lifetime motor warranty; 5-year parts warranty; 1-year accessory warranty.",
+      "imagePath": "/assets/openers/2026/liftmaster-98022-premium.webp",
+      "mount": "Wall mount",
+      "route": "/garage-door-openers/liftmaster-98022",
+      "compatibility": "For compatible sectional doors with torsion assemblies; side-room, shaft, spring system, track/drum arrangement, power and door balance must be assessed. Weight capacity alone does not establish compatibility."
+    },
+    {
+      "slug": "liftmaster-98032",
+      "name": "LiftMaster 98032",
+      "manufacturerModel": "98032",
+      "price": 899,
+      "installationBase": 249,
+      "manufacturerUrl": "https://www.liftmaster.com/premium-series-heavy-duty-dc-battery-backup-wall-mount-wi-fi-garage-door-opener/p/98032MC",
+      "headline": "Wall-mount power for heavier doors.",
+      "summary": "A heavy-duty wall-mount opener for compatible doors in LiftMaster's 400–1,100 lb range. The 24 V DC motor, battery backup and remote LED light support a clear overhead layout.",
+      "features": [
+        "Heavy-duty wall-mount jackshaft design",
+        "24 V DC motor",
+        "Published 400–1,100 lb compatible-door range",
+        "Battery backup",
+        "1,000-lumen remote LED light"
+      ],
+      "specs": {
+        "Drive": "Wall-mount jackshaft",
+        "Motor": "24 V DC",
+        "Published door-weight range": "400–1,100 lb on compatible configurations",
+        "Lighting": "Remote LED, 1,000 lumens",
+        "Battery backup": "Yes",
+        "Timer-to-Close": "Yes"
+      },
+      "manufacturerWarranty": "Lifetime motor warranty; 5-year parts warranty; 1-year accessory and battery warranties.",
+      "imagePath": "/assets/openers/2026/liftmaster-98032-premium.webp",
+      "mount": "Wall mount",
+      "route": "/garage-door-openers/liftmaster-98032",
+      "compatibility": "Not a universal upgrade for light residential doors. The published minimum door weight is 400 lb. Torsion shaft, drum, door profile, track and clearance conditions must meet the current installation manual; high/vertical-lift configuration limits can be lower than 1,100 lb."
+    }
+  ]
+}
